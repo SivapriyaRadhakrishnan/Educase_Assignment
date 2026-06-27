@@ -1,0 +1,7 @@
+.solid {
+  border-bottom: 1px solid rgba(217, 217, 217, 0.72);
+}
+
+.dotted {
+  border-bottom: 1px dashed var(--border);
+}

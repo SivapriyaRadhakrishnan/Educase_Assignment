@@ -1,0 +1,16 @@
+.screen {
+  background: var(--surface);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 41px;
+}
+
+.actions {
+  display: grid;
+  gap: 10px;
+  margin-top: 29px;
+}

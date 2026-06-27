@@ -1,0 +1,61 @@
+.screen {
+  background: var(--surface);
+}
+
+.content {
+  position: relative;
+  height: 100%;
+  padding: 40px 20px 84px;
+}
+
+.fields {
+  display: grid;
+  gap: 18px;
+  margin-top: 31px;
+}
+
+.agency {
+  min-width: 0;
+  margin: 17px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.agency legend {
+  margin-bottom: 13px;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.agency legend::after {
+  color: var(--error);
+  content: ' *';
+}
+
+.radioGroup {
+  display: flex;
+  gap: 23px;
+}
+
+.footer {
+  position: absolute;
+  right: 20px;
+  bottom: 30px;
+  left: 20px;
+}
+
+@media (max-height: 700px) {
+  .content {
+    padding-top: 28px;
+  }
+
+  .fields {
+    gap: 12px;
+    margin-top: 23px;
+  }
+
+  .footer {
+    bottom: 20px;
+  }
+}
