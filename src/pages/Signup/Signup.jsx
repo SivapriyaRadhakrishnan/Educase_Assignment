@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import Button from '../../components/Button/Button'
 import TextField from '../../components/Input/TextField'
 import RadioButton from '../../components/RadioButton/RadioButton'
+import { registerUser, setCurrentSession } from '../../utils/storage'
 import shared from '../page.module.css'
 import styles from './Signup.module.css'
 
@@ -30,6 +31,7 @@ function Signup() {
   const [values, setValues] = useState(initialValues)
   const [touched, setTouched] = useState({})
   const [submitted, setSubmitted] = useState(false)
+  const [formError, setFormError] = useState('')
 
   const errors = useMemo(
     () =>
@@ -43,6 +45,7 @@ function Signup() {
   const updateField = (event) => {
     const { name, value } = event.target
     setValues((current) => ({ ...current, [name]: value }))
+    setFormError('')
   }
 
   const markTouched = (event) => {
@@ -54,8 +57,17 @@ function Signup() {
   const handleSubmit = (event) => {
     event.preventDefault()
     setSubmitted(true)
+    setFormError('')
 
     if (Object.keys(errors).length === 0) {
+      const result = registerUser(values)
+
+      if (result.error) {
+        setFormError(result.error)
+        return
+      }
+
+      setCurrentSession(result.user.id)
       navigate('/profile')
     }
   }
@@ -101,7 +113,7 @@ function Signup() {
             autoComplete="email"
             required
             value={values.email}
-            error={getError('email')}
+            error={getError('email') || formError}
             onBlur={markTouched}
             onChange={updateField}
           />

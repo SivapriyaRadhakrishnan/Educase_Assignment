@@ -1,11 +1,16 @@
-.avatar {
+.wrapper {
   position: relative;
   width: 76px;
   height: 76px;
   flex: 0 0 76px;
+}
+
+.avatar {
+  width: 76px;
+  height: 76px;
   display: grid;
   place-items: center;
-  overflow: visible;
+  overflow: hidden;
   border-radius: 50%;
   color: var(--surface);
   background:
@@ -22,6 +27,13 @@
   opacity: 0.88;
 }
 
+.avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
 .camera {
   position: absolute;
   right: -2px;
@@ -35,4 +47,31 @@
   color: var(--surface);
   background: var(--primary);
   font-size: 13px;
+  cursor: pointer;
+  transition:
+    box-shadow var(--transition),
+    transform var(--transition);
+}
+
+.camera:hover {
+  box-shadow: 0 6px 14px rgba(108, 37, 255, 0.28);
+  transform: translateY(-1px);
+}
+
+.camera:active {
+  transform: scale(0.96);
+}
+
+.camera:focus-within {
+  outline: 3px solid rgba(108, 37, 255, 0.2);
+  outline-offset: 2px;
+}
+
+.camera input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }

@@ -2,6 +2,7 @@ import { memo, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import Button from '../../components/Button/Button'
 import TextField from '../../components/Input/TextField'
+import { loginUser } from '../../utils/storage'
 import shared from '../page.module.css'
 import styles from './Login.module.css'
 
@@ -10,6 +11,7 @@ const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 function Login() {
   const navigate = useNavigate()
   const [values, setValues] = useState({ email: '', password: '' })
+  const [authError, setAuthError] = useState('')
 
   const isValid = useMemo(
     () => emailPattern.test(values.email.trim()) && values.password.trim().length >= 6,
@@ -19,11 +21,19 @@ function Login() {
   const updateField = (event) => {
     const { name, value } = event.target
     setValues((current) => ({ ...current, [name]: value }))
+    setAuthError('')
   }
 
   const handleSubmit = (event) => {
     event.preventDefault()
     if (isValid) {
+      const user = loginUser(values.email, values.password)
+
+      if (!user) {
+        setAuthError('Invalid email or password.')
+        return
+      }
+
       navigate('/profile')
     }
   }
@@ -57,6 +67,7 @@ function Login() {
             placeholder="Enter password"
             autoComplete="current-password"
             value={values.password}
+            error={authError}
             onChange={updateField}
           />
         </div>

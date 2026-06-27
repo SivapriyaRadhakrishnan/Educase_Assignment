@@ -11,7 +11,7 @@
   height: 812px;
   overflow: hidden;
   border: 1px solid rgba(217, 217, 217, 0.62);
-  border-radius: var(--radius-phone);
+  border-radius: 0;
   background: var(--surface);
   box-shadow: var(--shadow);
 }
