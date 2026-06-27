@@ -4,7 +4,7 @@
 
 .body {
   height: calc(100% - 69px);
-  padding: 30px 20px 0;
+  padding: 29px 20px 0;
   background: var(--profile-bg);
 }
 
@@ -34,7 +34,7 @@
 }
 
 .description {
-  margin: 28px 0 20px;
+  margin: 29px 0 20px;
   color: var(--text);
   font-size: 14px;
   line-height: 1.55;

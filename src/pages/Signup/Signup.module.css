@@ -5,24 +5,24 @@
 .content {
   position: relative;
   height: 100%;
-  padding: 40px 20px 84px;
+  padding: 39px 20px 84px;
 }
 
 .fields {
   display: grid;
-  gap: 18px;
+  gap: 17px;
   margin-top: 31px;
 }
 
 .agency {
   min-width: 0;
-  margin: 17px 0 0;
+  margin: 18px 0 0;
   padding: 0;
   border: 0;
 }
 
 .agency legend {
-  margin-bottom: 13px;
+  margin-bottom: 12px;
   color: var(--text);
   font-size: 13px;
   font-weight: 500;
@@ -35,7 +35,7 @@
 
 .radioGroup {
   display: flex;
-  gap: 23px;
+  gap: 24px;
 }
 
 .footer {

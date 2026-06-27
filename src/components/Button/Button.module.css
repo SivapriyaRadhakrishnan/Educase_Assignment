@@ -1,5 +1,6 @@
 .button {
   width: 100%;
+  height: 46px;
   min-height: 46px;
   display: inline-flex;
   align-items: center;

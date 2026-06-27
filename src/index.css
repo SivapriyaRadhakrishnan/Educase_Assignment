@@ -17,9 +17,7 @@ body {
   margin: 0;
   font-family: var(--font-family);
   color: var(--text);
-  background:
-    radial-gradient(circle at top left, rgba(202, 182, 255, 0.38), transparent 34%),
-    linear-gradient(145deg, #fbfaff 0%, #f4f2f9 48%, #f8f8f8 100%);
+  background: var(--background);
   font-size: 14px;
   font-weight: 400;
   line-height: 1.45;

@@ -4,7 +4,7 @@
 
 .content {
   height: 100%;
-  padding: 40px 20px 0;
+  padding: 39px 20px 0;
 }
 
 .copy {
@@ -13,6 +13,6 @@
 
 .fields {
   display: grid;
-  gap: 23px;
+  gap: 22px;
   margin: 31px 0 14px;
 }
