@@ -51,16 +51,6 @@ function Profile() {
           <div className={styles.identity}>
             <h2>{user.fullName}</h2>
             <p>{user.email}</p>
-            <dl className={styles.meta}>
-              <div>
-                <dt>Company</dt>
-                <dd>{user.company || 'Not provided'}</dd>
-              </div>
-              <div>
-                <dt>Agency</dt>
-                <dd>{user.agency === 'yes' ? 'Yes' : 'No'}</dd>
-              </div>
-            </dl>
           </div>
         </div>
 

@@ -55,7 +55,7 @@ function Login() {
             label="Email Address"
             name="email"
             type="email"
-            placeholder="Enter email address"
+            placeholder="Enter your email address"
             autoComplete="email"
             value={values.email}
             onChange={updateField}
@@ -64,7 +64,7 @@ function Login() {
             label="Password"
             name="password"
             type="password"
-            placeholder="Enter password"
+            placeholder="Enter your password"
             autoComplete="current-password"
             value={values.password}
             error={authError}

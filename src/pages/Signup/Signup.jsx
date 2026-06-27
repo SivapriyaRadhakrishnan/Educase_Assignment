@@ -85,7 +85,7 @@ function Signup() {
           <TextField
             label="Full Name"
             name="fullName"
-            placeholder="Marry Doe"
+            placeholder="Enter your full name"
             autoComplete="name"
             required
             value={values.fullName}
@@ -97,7 +97,7 @@ function Signup() {
             label="Phone Number"
             name="phone"
             type="tel"
-            placeholder="9876543210"
+            placeholder="Enter your phone number"
             autoComplete="tel"
             required
             value={values.phone}
@@ -109,7 +109,7 @@ function Signup() {
             label="Email Address"
             name="email"
             type="email"
-            placeholder="marry@example.com"
+            placeholder="Enter your email address"
             autoComplete="email"
             required
             value={values.email}
@@ -121,7 +121,7 @@ function Signup() {
             label="Password"
             name="password"
             type="password"
-            placeholder="Enter password"
+            placeholder="Enter your password"
             autoComplete="new-password"
             required
             value={values.password}
@@ -132,7 +132,7 @@ function Signup() {
           <TextField
             label="Company Name"
             name="company"
-            placeholder="Company name"
+            placeholder="Enter your company name"
             autoComplete="organization"
             value={values.company}
             onChange={updateField}
